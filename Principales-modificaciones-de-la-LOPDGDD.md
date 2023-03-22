@@ -19,7 +19,9 @@ Las [brechas en la seguridad](https://protecciondatos-lopd.com/empresas/notifica
 
 Si, además, en esa violación se pueden ver afectados [datos de carácter sensible](https://protecciondatos-lopd.com/empresas/datos-especialmente-protegidos-sensibles/) y con gran repercusión a los afectados, también se le deberá notificar a los mismos.
 
-El consentimiento, con carácter general, debe ser libre, informado, específico e inequívoco. Las empresas deben revisar la forma en la que obtienen y guardan el consentimiento. Para poder considerar que el consentimiento es “incuestionable”, el Reglamento General de Protección de Datos requiere que haya una declaración de los interesados o una acción positiva que apunte al acuerdo del interesado. La aceptación no puede deducirse del silencio o de la inacción de los ciudadanos.
+El consentimiento, con carácter general, debe ser libre, informado, específico e inequívoco. Las empresas deben revisar la forma en la que obtienen y guardan el consentimiento. Para poder considerar que el consentimiento es “incuestionable”, el Reglamento General de Protección de Datos requiere que haya una declaración de los interesados o una acción positiva que apunte al acuerdo del interesado. 
+
+**La aceptación no puede deducirse del silencio o de la inacción de los ciudadanos.**
 
 Define la figura del Delegado de Protección de Datos (DPD/DPO). 
 
