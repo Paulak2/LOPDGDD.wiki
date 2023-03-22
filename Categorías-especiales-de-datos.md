@@ -8,7 +8,10 @@ Se realice, en el ámbito de sus actividades legítimas y con las debidas garant
 Se refiera a datos personales que el interesado ha hecho manifiestamente públicos.
 Sea imprescindible para la formulación, el ejercicio o la defensa de reclamaciones o cuando los tribunales actúen en ejercicio de su función judicial.
 Existan razones de un interés público esencial.
-Videovigilancia
+
+
+* Videovigilancia
+
 La ley de protección de datos personales contempla que la empresa pueda tratar las [grabaciones obtenidas por cámaras fotográficas y de vídeo](https://protecciondatos-lopd.com/empresas/me-pueden-grabar-en-el-trabajo/). Además de aquellos datos relacionados con la localización del trabajador siempre que sea para el ejercicio de las funciones de control de los empleados previstas en el Estatuto de los trabajadores y se ejerzan dentro de la ley.
 
 *No podrá haber cámaras en zonas de descanso, baños, vestuarios, aseos, etc.
@@ -23,4 +26,6 @@ Lugar donde consultar más información
 En general, se prohíben en las zonas de esparcimiento y descanso.
 
 Además, obliga a la empresa a informar a sus empleados de la existencia y localización de estos dispositivos de grabación, y de lo que supondrá descubrir determinadas actuaciones a través de ellos.
+
+
 
