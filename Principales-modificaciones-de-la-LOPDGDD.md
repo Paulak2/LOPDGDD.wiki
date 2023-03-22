@@ -23,7 +23,7 @@ El consentimiento, con carácter general, debe ser libre, informado, específico
 
 **La aceptación no puede deducirse del silencio o de la inacción de los ciudadanos.**
 
-Define la figura del Delegado de Protección de Datos (DPD/DPO). 
+* Define la figura del Delegado de Protección de Datos (DPD/DPO). 
 
 La esencia de la ley de protección de datos es adaptar el ordenamiento español al [Reglamento general de Protección de Datos](https://protecciondatos-lopd.com/empresas/rgpd-reglamento-general-proteccion-datos/). Para ello, el modelo español ha tenido que incorporar algunas novedades importantes. Entre otras cuestiones, se recogen nuevas responsabilidades sobre tratamiento de datos personales en procedimientos transfronterizos, y establece garantías para la investigación biomédica más allá de la protección personal.
 
