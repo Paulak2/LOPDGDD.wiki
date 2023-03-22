@@ -27,5 +27,11 @@ En general, se prohíben en las zonas de esparcimiento y descanso.
 
 Además, obliga a la empresa a informar a sus empleados de la existencia y localización de estos dispositivos de grabación, y de lo que supondrá descubrir determinadas actuaciones a través de ellos.
 
+* Infracciones penales 
 
+Sólo se podrán tratar estos datos cuando:
+
+Los responsables de tratamiento sean los órganos competentes para la instrucción del procedimiento sancionador, para la declaración de las infracciones o la imposición de las sanciones. Siempre y cuando, estos datos sean estrictamente necesarios para la finalidad perseguida por esos órganos.
+Se prevea por una norma legal.
+Se lleve a cabo por Abogados y Procuradores, con objeto de recoger la información facilitada por sus clientes en el ejercicio de sus funciones.
 
