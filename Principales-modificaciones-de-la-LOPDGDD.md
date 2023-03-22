@@ -25,12 +25,5 @@ Define la figura del Delegado de Protección de Datos (DPD/DPO).
 
 La esencia de la ley de protección de datos es adaptar el ordenamiento español al [Reglamento general de Protección de Datos](https://protecciondatos-lopd.com/empresas/rgpd-reglamento-general-proteccion-datos/). Para ello, el modelo español ha tenido que incorporar algunas novedades importantes. Entre otras cuestiones, se recogen nuevas responsabilidades sobre tratamiento de datos personales en procedimientos transfronterizos, y establece garantías para la investigación biomédica más allá de la protección personal.
 
-* Datos de personas fallecidas
 
-La ley 3/2018 indica que podrán dirigirse al responsable o encargado del tratamiento al objeto de solicitar el acceso a los datos personales de personas fallecidas y, en su caso, su rectificación o supresión:
-
-Personas vinculadas por razones familiares o de hecho.
-Instituciones o personas a las que el fallecido hubiese designado expresamente para ello.
-Representantes legales de los menores y el Ministerio Fiscal.
-Representantes legales de las personas con discapacidad, el Ministerio Fiscal y el personal de apoyo.
 
